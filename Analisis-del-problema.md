@@ -8,4 +8,4 @@ Un gimnasio necesita  un sistema de registros de usuarios, entrenadores y rutina
 
 3.  Usuario del gimnasio: Persona registrada que sigue una rutina personalizada. 
 
-# Objetivos del sistemas
+# Objetivos del sistema
