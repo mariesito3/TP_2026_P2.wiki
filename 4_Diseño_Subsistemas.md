@@ -18,3 +18,4 @@ El sistema se divide en 4 Modelos y 4 Subsistemas
 ![My First Board (2)](https://github.com/user-attachments/assets/90f816b4-418b-4028-9178-1ad3ed88979b)
 ## Diagrama de clases
 
+![My First Board (3)](https://github.com/user-attachments/assets/41cff38c-ae0b-4e11-90ba-645569fda9bb)
